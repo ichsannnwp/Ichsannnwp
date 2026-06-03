@@ -30,7 +30,7 @@ Beberapa hal yang saya pelajari dan dokumentasikan di sini:
 ## 📫 Mari Terhubung
 Saya sangat senang jika bisa bertukar pikiran dengan sesama pengembang:
 * **Instagram:** [@ichsannnwp](https://instagram.com/ichsannnwp)
-* **LinkedIn:** [linkedin.com/in/ichsan-wp](https://linkedin.com/in/ichsan-wp)
+* **LinkedIn:** [linkedin.com/in/ichsan-wp](https://linkedin.com/in/ichsan-wahyu-priambudi)
 
 ---
 *“Satu baris kode setiap hari adalah langkah menuju pemahaman yang lebih baik.”*
