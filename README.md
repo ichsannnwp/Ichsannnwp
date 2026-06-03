@@ -21,7 +21,9 @@ Beberapa hal yang saya pelajari dan dokumentasikan di sini:
 
 ## 📊 Aktivitas GitHub
 <p align="center">
-  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ichsannnwp&show_icons=true&theme=radial)](https://github.com/ichsannnwp)
+  <a href="https://github.com/ichsannnwp">
+  <img src="https://github-readme-stats.vercel.app/api?username=ichsannnwp&show_icons=true&theme=radial" alt="GitHub Stats" />
+</a>
 </p>
 
 ---
