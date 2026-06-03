@@ -21,8 +21,7 @@ Beberapa hal yang saya pelajari dan dokumentasikan di sini:
 
 ## 📊 Aktivitas GitHub
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=ichsannnwp&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ichsannnwp&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
+  [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ichsannnwp&show_icons=true&theme=radial)](https://github.com/ichsannnwp)
 </p>
 
 ---
