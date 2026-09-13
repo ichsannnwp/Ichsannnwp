@@ -13,7 +13,7 @@ Terima kasih sudah mampir ke profil GitHub saya. Saya adalah seorang antusias IT
 
 ## 📂 Proyek yang Sedang/Pernah Dikerjakan
 Beberapa hal yang saya pelajari dan dokumentasikan di sini:
-* **[Sistem Pembayaran SiPAM]([https://github.com/ichsannnwp/web-management-system-final](https://github.com/ichsannnwp/SiPAM-RPL)**: Sistem Pembayaran berbasis Qris untuk tagihan pembayaran pelanggan (Tugas Akhir Semester 4).
+* **[Sistem Pembayaran SiPAM](https://github.com/ichsannnwp/web-management-system-final](https://github.com/ichsannnwp/SiPAM-RPL)**: Sistem Pembayaran berbasis Qris untuk tagihan pembayaran pelanggan (Tugas Akhir Semester 4).
 * **[Andhong Jogja](https://github.com/ichsannnwp/andhong)**: Eksplorasi pemetaan rute menggunakan Leaflet.js dan PHP.
 * **[Web Management System](https://github.com/ichsannnwp/web-management-system-final)**: Proyek kolaborasi sistem informasi berbasis web (Tugas Akhir Semester 3).
 * **Latihan Praktikum**: Koleksi progres belajar mingguan saya.
