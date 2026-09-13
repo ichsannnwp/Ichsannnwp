@@ -19,14 +19,6 @@ Beberapa hal yang saya pelajari dan dokumentasikan di sini:
 
 ---
 
-## 📊 Aktivitas GitHub
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ichsannnwp&theme=react-dark"/>
-</a>
-</p>
-
----
-
 ## 📫 Mari Terhubung
 Saya sangat senang jika bisa bertukar pikiran dengan sesama pengembang:
 * **Instagram:** [@ichsannnwp](https://instagram.com/ichsannnwp)
