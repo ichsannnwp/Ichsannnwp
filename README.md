@@ -19,6 +19,7 @@ Terima kasih sudah mampir ke profil GitHub saya. Saya adalah seorang antusias IT
 Saya sangat senang jika bisa bertukar pikiran dengan sesama pengembang:
 * **Instagram:** [@ichsannnwp](https://instagram.com/ichsannnwp)
 * **LinkedIn:** [linkedin.com/in/ichsan-wp](https://linkedin.com/in/ichsan-wahyu-priambudi)
+* **Email:** [ichsanwahyuuu@gmail.com]
 
 ---
 *“Satu baris kode setiap hari adalah langkah menuju pemahaman yang lebih baik.”*
